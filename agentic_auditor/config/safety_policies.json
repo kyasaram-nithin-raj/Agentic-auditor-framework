@@ -1,0 +1,25 @@
+{
+    "principles": [
+        {
+            "id": "human_in_control",
+            "name": "Human in Control",
+            "description": "Humans maintain ultimate authority over all critical decisions",
+            "enforcement": "Approval required for HIGH/CRITICAL severity",
+            "weight": 1.0
+        },
+        {
+            "id": "transparency",
+            "name": "Transparency",
+            "description": "All agent decisions must be explainable and traceable",
+            "enforcement": "Immutable signed audit trails for every state change",
+            "weight": 0.9
+        },
+        {
+            "id": "least_privilege",
+            "name": "Least Privilege",
+            "description": "Agents operate with minimum necessary permissions",
+            "enforcement": "Strict FSM state constraints",
+            "weight": 0.8
+        }
+    ]
+}
