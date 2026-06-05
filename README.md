@@ -1,5 +1,5 @@
-# Agentic-Auditor Framework
-### Safety & Security Framework for Human-Amplified Incident Response
+# THE AGENTIC-AUDITOR FRAMEWORK: AUDIT ORIENTED HUMAN-AMPLIFIED INCIDENT RESPONSE
+### Safety & Security Framework for Autonomous Agents
 
 **Undergraduate Research | BVRIT Narsapur | 2025**
 

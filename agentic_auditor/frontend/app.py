@@ -131,8 +131,8 @@ with head_left:
     <div style="display: flex; align-items: center; gap: 15px;">
         <span style="font-size: 2.2rem;">🛡️</span>
         <div>
-            <h1 style="margin: 0; font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em;">Agentic-Auditor</h1>
-            <p style="margin: 0; color: var(--text-muted); font-size: 0.9rem;">Autonomous Safety & Security Framework</p>
+            <h1 style="margin: 0; font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; text-transform: uppercase;">The Agentic-Auditor Framework</h1>
+            <p style="margin: 0; color: var(--text-muted); font-size: 0.85rem;">Audit Oriented Human-Amplified Incident Response | BVRIT 2025</p>
         </div>
     </div>
     """, unsafe_allow_html=True)
