@@ -1,6 +1,0 @@
-PS N:\AI AGENTIC> python -u agentic_auditor/app/main.py
-Traceback (most recent call last):
-  File "N:\AI AGENTIC\agentic_auditor\app\main.py", line 8, in <module>
-    from .models import Incident, IncidentCreate, IncidentStatus, SeverityLevel
-ImportError: attempted relative import with no known parent package
-PS N:\AI AGENTIC> 
